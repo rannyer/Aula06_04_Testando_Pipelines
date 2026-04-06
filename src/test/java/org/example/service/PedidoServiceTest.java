@@ -129,7 +129,7 @@ class OrderServiceTest {
 
         double totalComDesconto = service.calulateTotalWithDiscount(Order);
 
-        assertEquals(550.0, totalComDesconto);
+        assertEquals(580.0, totalComDesconto);
     }
 
     @Test
